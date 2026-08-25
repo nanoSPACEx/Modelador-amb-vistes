@@ -1,0 +1,6 @@
+{
+  "name": "IsoModeler 3D",
+  "description": "Una aplicació per modelar 3D amb vòxels i projeccions octogonals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
